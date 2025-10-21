@@ -1,0 +1,275 @@
+<!DOCTYPE HTML>
+<html lang="IT">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<title>Pixel Web and Graphic Agency</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" href="./style.css">
+	<script src="http://ajax.aspnetcdn.com/ajax/jQuery/jquery-3.4.1.js"></script>
+	<script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js"></script>
+	<script src="./script.js"></script>
+	<script>
+		function myFunction() {
+		  var x = document.getElementById("myLinks");
+		  if (x.style.display === "block") {
+			x.style.display = "none";
+		  } else {
+			x.style.display = "block";
+		  }
+		}
+	</script>
+</head>
+
+<body>
+	<section id ="navigationBar" class="grid-container-menu">
+		<div id ="logo" class="items-menu"><img src="../img/logo.png" alt="logo"/></div>
+		<nav id="nav" class="items-menu"> 
+			<ul>
+				<li class="attivo"><a href="#">Home</a></li>
+				<li><a href="#">Portfolio</a></li>
+				<li><a href="./servizi.html">I nostri servizi</a></li>
+				<li><a href="#">Blog</a></li>
+				<li><a href="#">Lavora con noi</a></li>
+				<li><a href="./contatti.html">Info e contatti</a></li>
+				<li><a href="#">Chi siamo</a></li>
+			</ul>
+		</nav>
+		<div id = "socialicon" class="items-menu">
+			<a href = "#"><img class = "menuicone" src = "../img/fb.png" alt ="facebook"/></a>
+			<a href = "#"><img class = "menuicone" src = "../img/ig.png" alt ="instagram"/></a>
+			<a href="#"><img class = "menuicone" src = "../img/in.png" alt ="linkedin"/></a>
+		</div>
+	</section>
+	
+	<div class="mobile-container">
+		<div class="topnav">
+			<a href="#" class="active">Home</a>
+			<div id="myLinks">
+				<a href="#">Portfolio</a>
+				<a href="./servizi.html">I nostri servizi</a>
+				<a href="#">Blog</a>
+				<a href="#">Lavora con noi</a>
+				<a href="./contatti.html">Info e contatti</a>
+				<a href="#">Chi Siamo</a>
+			</div>
+			<a href="javascript:void(0);" class="icon" onclick="myFunction()">
+				<i class="fa fa-bars"></i>
+			</a>
+		</div>
+	</div>
+		
+	<header>
+		<h1>Pixel</h1>
+		<h2>Web & Graphic Agency</h2>
+		<p>Realizziamo siti web, e-commerce, grafiche, strategie di marketing digitale per il tuo business</p>
+	</header>
+	
+	<section id="metodo">
+		<h3>Il nostro metodo</h3>
+		<div class="punti" id="punto1">
+			<img src = "../img/icona_idea.png" alt ="simbolo idea"/>
+			<h4>Studiamo la tua idea</h4>
+			<p>Studiamo il tuo progetto ed elaboriamo assieme una strategia su misura per raggiungere i tuoi obiettivi</p>
+		</div>
+		<div class="punti" id="punto2">
+			<img src = "../img/icona_progetto.png" alt ="progetto"/>
+			<h4>Sviluppiamo il progetto</h4>
+			<p>Sviluppiamo soluzioni per comunicare il tuo business<p>
+		</div>
+		<div class="punti" id="punto3">
+			<img src = "../img/icona_assistenza.png" alt ="assistente tecnico"/>
+			<h4>Ti offriamo assistenza</h4>
+			<p>Accompagniamo i nostri clienti nel loro percorso anche post-vendita con il nostro servizio di assistenza</p>	
+		</div>
+	</section>
+	
+	<div class="container">
+		<div class="row">
+			<div class="col-sm-3">
+				<a class="btn btn-lg" href="./contatti.html">
+					<span>Richiedi un preventivo</span>
+				</a>
+			</div>
+		</div>
+	</div>
+	
+	<section id = "services">
+		<h3 class ="sottotitolo">Per conoscerci</h3>
+		<h3 id ="titolos">i nostri servizi</h3>
+		<table>
+			<tr>
+				<td class="colonne">
+					<h4>Realizzazione Siti web</h4>
+					<p>Il sito internet è una vetrina per la tua attività e il biglietto da visita con cui ti presenti. Creiamo siti responsive per tutte le esigenze.</p>
+				</td>
+				<td class="colonne" id="colonna2">
+					<h4>Sviluppo E-commerce</h4>
+					<p>Progettiamo e sviluppiamo siti internet eCommerce professionali, con funzionalità avanzate e alte performance di marketing, per ampliare il tuo business.</p>
+				</td>
+				<td class="colonne" id="colonna3">
+					<h4>Grafiche personalizzate</h4>
+					<p>Un’immagine coordinata è fondamentale per promuovere il tuo business. Creiamo loghi, grafiche per la stampa e web</p>
+				</td>
+			</tr>
+			<tr>
+				<td class="colonne">
+					<h4>Social Media Marketing</h4>
+					<p>Definiamo il piano di comunicazione più adatto e le strategie per l’advertising su Facebook ed Instagram, promuovendo la tua attività per aiutarti a ottenere nuovi clienti, tramite campagne per locali o per e-commerce.</p>
+				</td>
+				<td class="colonne">
+					<h4>Copywriting</h4>
+					<p>Un blog è lo strumento giusto per farsi conoscere, coinvolgere persone e promuovere la propria attività. Costruiamo il tuo blog e scriviamo gli articoli in base alle tue richieste, ottimizzati per il posizionamento nelle ricerche.</p>
+				</td>
+				<td class="colonne">
+					<h4>Pubblicità</h4>
+					<p>Impostare e gestire campagne pubblicitarie sia online (Google ADS, Facebook ADS, etc.) che offline con una strategia omnichannel.</p>
+				</td>
+			</tr>
+		</table>
+	</section>
+	
+	<div id ="portfolio">
+		<h3 class ="sottotitolo">i nostri lavori</h3>
+		<h3>Portfolio</h3>
+		<div id = "hover1" class="mouse-dir-effect"><span id="span1" class="titoli"></span><img class = "port1" src = "../img/port1.png" alt ="sito portfolio"/></div>
+		<div id = "hover2" class="mouse-dir-effect"><span id="span2" class="titoli"></span><img class = "port1" src = "../img/port2.jpg" alt ="sito portfolio"/></div>
+		<div id = "hover3" class="mouse-dir-effect"><span id="span3" class="titoli"></span><img class = "port1" src = "../img/port3.jpg" alt ="sito portfolio"/></div>
+		<div id = "hover4" class="mouse-dir-effect"><span id="span4" class="titoli"></span><img class = "port2" src = "../img/port4.jpg" alt ="sito portfolio"/></div>
+		<div id = "hover5" class="mouse-dir-effect"><span id="span5" class="titoli"></span><img class = "port2" src = "../img/port5.jpg" alt ="sito portfolio"/></div>
+		<div id = "hover6" class="mouse-dir-effect"><span id="span6" class="titoli"></span><img class = "port2" src = "../img/port6.jpg" alt ="sito portfolio"/></div>
+		<div id = "hover7" class="mouse-dir-effect"><span id="span7" class="titoli"></span><img class = "port3" src = "../img/port7.jpg" alt ="sito portfolio"/></div>
+		<div id = "hover8" class="mouse-dir-effect"><span id="span8" class="titoli"></span><img class = "port3" src = "../img/port8.jpg" alt ="sito portfolio"/></div>
+		<div id = "hover9" class="mouse-dir-effect"><span id="span9" class="titoli"></span><img class = "port3" src = "../img/port6.jpg" alt ="sito portfolio"/></div>
+		<div id="workarea3">
+			<div class="position">
+				<div class="svg-wrapper">
+					<svg height="40" width="250" xmlns="http://www.w3.org/2000/svg">
+						<rect id="shape" height="40" width="250"/>
+						<div id="text3">
+							<a href="#"><span class="spot"></span>Scopri tutti i lavori</a>
+						</div>
+					 </svg>
+				</div>
+			</div> 
+		</div>
+	</div>
+	
+	<section class="grid_container_h">
+			<div class ="grid_items_h">
+				<h2>Lavora con noi</h2>
+				<p>Nella pagina dedicata troverai tutte le posizioni aperte e i ruoli che stiamo cercando per ampliare il nostro team.<br/>
+				Se sei interessato alle nostre proposte e ritieni di soddisfare i requisiti necessari alla candidatura, inviaci il tuo Curriculum Vitae e sarai ricontattato!<br/>
+				Pixel è sempre alla ricerca di giovani talenti, il prossimo potresti essere tu!<br/>	
+				Per qualsiasi domanda non esitare a contattarci!</p>	
+				<button id ="vj">Vai</button>
+			</div>	
+			<img class="grid_items_h" src ="../img/job_sfondo.png" alt ="illustrazione blog">
+			<img class="grid_items_h" src ="../img/blog_sfondo.png" alt ="illustrazione blog">
+			<div class="grid_items_h">
+				<h2>Blog</h2>
+				<p>Sei curioso di conoscere le ultime novità nel mondo del Web Design o vuoi semplicemente saperne di più?<br/>
+				Visita la sezione Blog e non perderti gli ultimi aggiornamenti da parte del nostro team!<br><br/>
+				Qui troverai nuovi articoli ogni settimana.</p>
+				<button id ="bj">Vai</button>
+			</div>
+	</section>
+	
+
+	<div id="body">
+		<div id="chat-circle" class="btn btn-raised">
+			<div id="chat-overlay"></div>
+			<i class="material-icons">Chat</i>
+		</div>
+		<div class="chat-box">
+			<div class="chat-box-header">ChatBot<span class="chat-box-toggle"><i class="material-icons">close</i></span>
+		</div>
+		<div class="chat-box-body">
+			<div class="chat-box-overlay"></div>
+			<div class="chat-logs"></div>
+		</div>
+		<div class="chat-input">      
+			<form>
+				<input type="text" id="chat-input" placeholder="Send a message..."/>
+				<button type="submit" class="chat-submit" id="chat-submit"><i class="material-icons">send</i></button>
+		  </form>      
+		</div>
+	  </div>
+	</div>
+	
+	<div id = "info">
+		<section id="about">
+			<h3>CHI SIAMO</h3>
+			<p>Vuoi conoscere i membri del nostro team da vicino? <br/>Visita la sezione dedicata per scoprire chi siamo <br/> e qual è la nostra mission.</p>
+			<p>Per non perderti nulla non dimenticare di seguirci <br/>anche sui nostri account social!</p>
+			<img id ="primaicona" class = "iconesocial" src = "../img/fb_icona.png" alt ="facebook"/>
+			<img class = "iconesocial" src = "../img/ig_icona.png" alt ="instagram"/>
+			<img class = "iconesocial" src = "../img/lk_icona.png" alt ="linkedin"/>
+			<div id="workarea">
+				<div class="position">
+					<div class="svg-wrapper">
+					  <svg height="40" width="150" xmlns="http://www.w3.org/2000/svg">
+						<rect id="shape" height="40" width="150" />
+						<div id="text">
+						  <a href="#"><span class="spot"></span>Scopri</a>
+						</div>
+					  </svg>
+					</div>
+				</div> 
+			</div>
+		</section>	
+		<section id="contact">
+			<h3>INFO E CONTATTI</h3>
+			<p>Trovi tutti i contatti utili nella pagina dedicata. Se hai dei dubbi o vuoi richiedere un preventivo non esitare a contattarci!</p>
+			<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d190029.01773253645!2d12.395913902046287!3d41.9099859737129!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f6196f9928ebb%3A0xb90f770693656e38!2sRoma%20RM!5e0!3m2!1sit!2sit!4v1666953031386!5m2!1sit!2sit" width="400" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+			<div id="workarea2">
+				<div class="position">
+					<div class="svg-wrapper">
+					  <svg height="40" width="150" xmlns="http://www.w3.org/2000/svg">
+						<rect id="shape" height="40" width="150" />
+						<div id="text2">
+						  <a href="#"><span class="spot"></span>Scopri</a>
+						</div>
+					  </svg>
+					</div>
+				</div> 
+			</div>
+		</section>
+	</div>
+	
+	<footer id="footer" class="grid-container">
+		<div class="grid-item">
+			<img src="../img/logoB.png" alt="logo"/>
+			<p id ="pfooter">2022 – Pixel srl – Via abc 12, 56125 Pisa PI – P.IVA: 00000000</p>
+		</div>
+		<nav id="navFooter" class="grid-item">
+			<h4>MENU</h4>
+			<ul>
+				<li class="attivo"><a href="#">Home</a></li>
+				<li><a href="#">Portfolio</a></li>
+				<li><a href="./servizi.html">I nostri servizi</a></li>
+				<li><a href="#">Blog</a></li>
+				<li><a href="#">Lavora con noi</a></li>
+				<li><a href="./contatti.html">Info e contatti</a></li>
+				<li><a href="#">Chi siamo</a></li>
+			</ul>
+		</nav>
+		<section class = "grid-item">
+			<h4>INFO UTILI</h4>
+			<ul>
+			<li>Privacy Policy</li>
+			<li>Cookie Policy</li>	
+			</ul>
+		</section>
+		<section class = "grid-item">
+			<h4>CONTATTI</h4>
+			<ul>
+			<li>info@pixel.it</li>
+			<li>333111223</li>
+			<li>Via aaaaa, Roma</li>
+			</ul>
+		</section>
+    </footer>
+
+</body>
+</html>
+   

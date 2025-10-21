@@ -1,0 +1,154 @@
+<!DOCTYPE HTML>
+<html lang="IT">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<title>Pixel Web and Graphic Agency</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" href="./style.css">
+	<script src="http://ajax.aspnetcdn.com/ajax/jQuery/jquery-3.4.1.js"></script>
+	<script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js"></script>
+	<script src="./script.js"></script>
+	<script>
+		function myFunction() {
+			var x = document.getElementById("myLinks");
+			if (x.style.display === "block") {
+				x.style.display = "none";
+			} else {
+				x.style.display = "block";
+			}
+		}
+	</script>
+</head>
+
+<body id = "bodyServizi">
+	<section id ="navigationBar" class="grid-container-menu">
+		<div id ="logo" class="items-menu"><img src="../img/logo.png" alt="logo"/></div>
+		<nav id="nav" class="items-menu"> 
+			<ul>
+				<li><a href="./homepage.html">Home</a></li>
+				<li><a href="#">Portfolio</a></li>
+				<li class="attivo"><a href="#">I nostri servizi</a></li>
+				<li><a href="#">Blog</a></li>
+				<li><a href="#">Lavora con noi</a></li>
+				<li><a href="./contatti.html">Info e contatti</a></li>
+				<li><a href="#">Chi siamo</a></li>
+			</ul>
+		</nav>
+		<div id = "socialicon" class="items-menu">
+			<a href = "#"><img class = "menuicone" src = "../img/fb.png" alt ="facebook"/></a>
+			<a href = "#"><img class = "menuicone" src = "../img/ig.png" alt ="instagram"/></a>
+			<a href="#"><img class = "menuicone" src = "../img/in.png" alt ="linkedin"/></a>
+		</div>
+	</section>
+	
+	<div class="mobile-container">
+		<div class="topnav">
+			<a href="#" class="active">I nostri servizi</a>
+			<div id="myLinks">
+				<a href="./homepage.html">Home</a>
+				<a href="#">Portfolio</a>
+				<a href="./servizi.html">I nostri servizi</a>
+				<a href="#">Blog</a>
+				<a href="#">Lavora con noi</a>
+				<a href="#">Chi Siamo</a>
+			</div>
+			<a href="javascript:void(0);" class="icon" onclick="myFunction()">
+				<i class="fa fa-bars"></i>
+			</a>
+		</div>
+	</div>
+	
+	<h1>Cosa realizziamo</h1>
+	<p id="introServizi">Se stai cercando un partner qualificato nel Digital Marketing per gestire attività SEO, Google e Social Ads, Social Media, Content Marketing, Web Design & Development, l’agenzia Pixel è la scelta migliore per raggiungere il tuo successo!</p>
+	
+	<section class="griglia_servizi">
+		<div class="items_servizi" id="serv1">
+			<img src = "../img/sito.png" alt ="icona siti"/>
+			<h2>Siti Web</h2>
+			<p>Realizzazione di siti web responsive e accessibili, adatti alla navigazione ottimale su qualunque dispositivo</p>
+		</div>
+		<div class="items_servizi" id="serv2">
+			<img src = "../img/ecommerce.png" alt ="icona ecommerce"/>
+			<h2>E-commerce</h2>
+			<p>Sviluppo di e-commerce per ampliare il tuo business anche online</p>
+		</div>
+		<div class="items_servizi" id="serv3">
+			<img src = "../img/blog.png" alt ="icona blog"/>
+			<h2>Blog</h2>
+			<p>Realizzazione di blog, indredibile strumento di comunicazione e promozione per attrarre clienti</p>
+		</div>
+		<div class="items_servizi" id="serv4">
+			<img src = "../img/seo.png" alt ="icona SEO"/>
+			<h2>SEO</h2>
+			<p>Ottimizzazione del posizionamento del sito per i motori di ricerca, lo strumento più utilizzato dagli utenti per ricercare prodotti e servizi</p>
+		</div>
+		<div class="items_servizi" id="serv5">
+			<img src = "../img/cw.png" alt ="icona scrittura"/>
+			<h2>Copywriting</h2>
+			<p>Web copywriting per siti, landing pages, magazine e blog, efficaci, persuasivi e SEO friendly</p>
+		</div>
+		<div class="items_servizi" id="serv6">
+			<img src = "../img/gd.png" alt ="icona graphic design"/>
+			<h2>Graphic Design</h2>
+			<p>Sviluppo della brand identity, loghi professionali, brochure, depliant e altre grafiche personalizzate</p>
+		</div>
+		<div class="items_servizi" id="serv7">
+			<img src = "../img/social.png" alt ="icona social"/>
+			<h2>Social Media Marketing</h2>
+			<p>Strategie e gestione dei social per migliorare la reputazione e la visibilità della tua azienda, generando partecipazione e fiducia da perte degli utenti</p>
+		</div>
+		<div class="items_servizi" id="serv8">
+			<img src = "../img/ads.jpg" alt ="icona pubblicità"/>
+			<h2>Social ADS</h2>
+			<p>Campagne pubblicitarie sui principali social, come Facebook, Instagram e LinkedIn</p>
+		</div>
+		<div class="items_servizi" id="serv9">
+			<img src = "../img/video.png" alt ="icona video"/>
+			<h2>Video Aziendali</h2>
+			<p>Realizzazione di video professionali per raccontare la tua attività in modo semplice ed efficace</p>
+		</div>
+	</section>
+	
+	<section id = "why">
+		<h2>Perchè dovresti sceglierci?</h2>
+		<h3>Sceglierci è un’opzione, conoscerci un’opportunità</h3>
+		<p>Ciò che contraddistingue un progetto è la professionalità, ma anche l’empatia. Ci occupiamo di tutta la vostra comunicazione, lavorando fianco a fianco, in maniera sinergica. Contattaci, muoviamo insieme i primi passi.</p>
+		<button id ="whyC">Contattaci</button>
+	</section>
+	
+	<footer id="footer" class="grid-container">
+		<div class="grid-item">
+			<img src="../img/logoB.png" alt="logo"/>
+			<p id ="pfooter">2022 – Pixel srl – Via abc 12, 56125 Pisa PI – P.IVA: 00000000</p>
+		</div>
+		<nav id="navFooter" class="grid-item">
+			<h4>MENU</h4>
+			<ul>
+				<li><a href="./homepage.html">Home</a></li>
+				<li><a href="#">Portfolio</a></li>
+				<li class="attivo"><a href="./servizi.html">I nostri servizi</a></li>
+				<li><a href="#">Blog</a></li>
+				<li><a href="#">Lavora con noi</a></li>
+				<li><a href="./contatti.html">Info e contatti</a></li>
+				<li><a href="#">Chi siamo</a></li>
+			</ul>
+		</nav>
+		<section class = "grid-item">
+			<h4>INFO UTILI</h4>
+			<ul>
+			<li>Privacy Policy</li>
+			<li>Cookie Policy</li>	
+			</ul>
+		</section>
+		<section class = "grid-item">
+			<h4>CONTATTI</h4>
+			<ul>
+			<li>info@pixel.it</li>
+			<li>333111223</li>
+			<li>Via aaaaa, Roma</li>
+			</ul>
+		</section>
+    </footer>
+	
+</body>
+</html>

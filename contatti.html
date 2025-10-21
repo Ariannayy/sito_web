@@ -1,0 +1,151 @@
+<!DOCTYPE HTML>
+<html lang="IT">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<title>Pixel Web and Graphic Agency</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" href="./style.css">
+	<script src="http://ajax.aspnetcdn.com/ajax/jQuery/jquery-3.4.1.js"></script>
+	<script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js"></script>
+	<script src="./script.js"></script>
+	<script>
+		function updateTextInput(val) {
+			  document.getElementById('textInput').value=val; 
+			}
+		function myFunction() {
+		  var x = document.getElementById("myLinks");
+		  if (x.style.display === "block") {
+			x.style.display = "none";
+		  } else {
+			x.style.display = "block";
+		  }
+		}
+	</script>
+</head>
+
+<body id = "bodyContatti">
+	<section id ="navigationBar" class="grid-container-menu">
+		<div id ="logo" class="items-menu"><img src="../img/logo.png" alt="logo"/></div>
+		<nav id="nav" class="items-menu"> 
+			<ul>
+				<li><a href="./homepage.html">Home</a></li>
+				<li><a href="#">Portfolio</a></li>
+				<li><a href="./servizi.html">I nostri servizi</a></li>
+				<li><a href="#">Blog</a></li>
+				<li><a href="#">Lavora con noi</a></li>
+				<li class="attivo"><a href="./contatti.html">Info e contatti</a></li>
+				<li><a href="#">Chi siamo</a></li>
+			</ul>
+		</nav>
+		<div id = "socialicon" class="items-menu">
+			<a href = "#"><img class = "menuicone" src = "../img/fb.png" alt ="facebook"/></a>
+			<a href = "#"><img class = "menuicone" src = "../img/ig.png" alt ="instagram"/></a>
+			<a href="#"><img class = "menuicone" src = "../img/in.png" alt ="linkedin"/></a>
+		</div>
+	</section>
+	
+	<div class="mobile-container">
+		<div class="topnav">
+			<a href="#" class="active">Info e Contatti</a>
+			<div id="myLinks">
+				<a href="./homepage.html">Home</a>
+				<a href="#">Portfolio</a>
+				<a href="./servizi.html">I nostri servizi</a>
+				<a href="#">Blog</a>
+				<a href="#">Lavora con noi</a>
+				<a href="#">Chi Siamo</a>
+			</div>
+			<a href="javascript:void(0);" class="icon" onclick="myFunction()">
+				<i class="fa fa-bars"></i>
+			</a>
+		</div>
+	</div>	
+	
+	<h1 class="contatti">Teniamoci in contatto</h1>
+	<h2 class="contatti">Contattaci per richiedere un preventivo o maggiori informazioni</h2>
+	
+	<section id = "recapiti">
+		<div class="rec" id="rec1">
+			<img src = "../img/icona_tel.png" alt ="simbolo telefono"/>
+			<p>333 111223</p>
+			<a href="tel:+39333111223">Chiama ora 33111223</a>
+		</div>
+		<div class="rec" id="rec2">
+			<img src = "../img/icona_mail.png" alt ="simbolo email"/>
+			<p>info@pixel.it</p>
+		</div>
+		<div class="rec" id="rec3">
+			<img src = "../img/icona_luogo.png" alt ="simbolo luogo"/>
+			<p>Via abc, Roma</p>
+		</div>
+	</section>
+	
+	<section class = "grid_container_c">
+		<form class = "grid_items_c">
+			<label for="nome">Il tuo nome*</label>
+			<input type="text" id="nome" name="nome" placeholder="Inserisci il tuo nome"/><br/>
+			<label for="tel">Telefono</label>
+			<input type="tel" id="tel" name="tel" placeholder="Inserisci il tuo numero di telefono"/><br/>
+			<label for="email">La tua email*</label>
+			<input type="email" id="email" name="email" placeholder="Inserisci il tuo indirizzo email"/><br/>
+			<label for="object">Oggetto*</label>
+			<input type="text" id="object" name="object" placeholder="Oggetto del messaggio"/><br/>
+			<label for="msg">Il tuo messaggio</label>
+			<input type="text" id="msg" name="msg"><br/>
+			<label for="radio"></label>
+			<input type="radio" name="Acconsento" value="Acconsento" id="radio">Selezionando questa casella acconsenti all'uso dei tuoi dati per scopi di email marketing.
+			<p>*I campi contrassegnati con l'asterisco sono obbligatori.</p>
+			<button>Invia</button>
+		</form>
+		<iframe class = "grid_items_c" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d190029.01773253645!2d12.395913902046287!3d41.9099859737129!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f6196f9928ebb%3A0xb90f770693656e38!2sRoma%20RM!5e0!3m2!1sit!2sit!4v1666953031386!5m2!1sit!2sit" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+	</section>
+	
+	<section id ="sezionePreventivo">
+		<form class="form">
+			<h2>Richiedi un preventivo</h2>
+			<p>Nome*:<input type="text" placeholder="Inserisci il tuo nome"/></p>
+			<p>Cognome*:<input type="text" placeholder="Inserisci il tuo cognome"/></p>
+			<p>Email*:<input type="email" placeholder="Inserisci il tuo indirizzo email"/></p>
+			<p>Fascia di prezzo (facoltativo):<br/><input id = "myrange" type="range" value="20" min="20" max="3000" onchange="updateTextInput(this.value)">
+			<input type="text" id="textInput" value=""></p>
+			<p>Messaggio:<input type="text" placeholder="Messaggio"/></p>
+			<button>Invia</button>
+		</form>
+	</section>
+
+	<footer id="footer" class="grid-container">
+		<div class="grid-item">
+			<img src="../img/logoB.png" alt="logo"/>
+			<p id ="pfooter">2022 – Pixel srl – Via abc 12, 56125 Pisa PI – P.IVA: 00000000</p>
+		</div>
+		<nav id="navFooter" class="grid-item">
+			<h4>MENU</h4>
+			<ul>
+				<li><a href="./homepage.html">Home</a></li>
+				<li><a href="#">Portfolio</a></li>
+				<li><a href="./servizi.html">I nostri servizi</a></li>
+				<li><a href="#">Blog</a></li>
+				<li><a href="#">Lavora con noi</a></li>
+				<li class="attivo"><a href="./contatti.html">Info e contatti</a></li>
+				<li><a href="#">Chi siamo</a></li>
+			</ul>
+		</nav>
+		<section class = "grid-item">
+			<h4>INFO UTILI</h4>
+			<ul>
+			<li>Privacy Policy</li>
+			<li>Cookie Policy</li>	
+			</ul>
+		</section>
+		<section class = "grid-item">
+			<h4>CONTATTI</h4>
+			<ul>
+			<li>info@pixel.it</li>
+			<li>333111223</li>
+			<li>Via aaaaa, Roma</li>
+			</ul>
+		</section>
+    </footer>
+
+</body>
+</html>
